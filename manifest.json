@@ -1,0 +1,15 @@
+{
+  "id": "its_greek_to_me",
+  "name": "It's Greek To Me",
+  "prefix": "igtm",
+  "author": [
+    "Prince_Tormar"
+  ],
+  "description": "Greek mythology expansion: 15 Olympian Jokers, the Gaia and Uranus planet cards, Holy and Undead card enhancements, Charon and Mount Olympus tarots, and The Gods Deck.",
+  "main_file": "ItsGreekToMe.lua",
+  "badge_colour": "3f7fd1",
+  "version": "0.1.0",
+  "dependencies": [
+    "Steamodded (>=26.829.*)"
+  ]
+}
