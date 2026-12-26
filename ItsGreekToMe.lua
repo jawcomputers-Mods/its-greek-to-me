@@ -44,6 +44,15 @@ SMODS.Atlas {
     py = 95,
 }
 
+-- The two see-through watermarks drawn on top of a card that has been
+-- enchanted: the star (Holy) at {x=0,y=0} and the skull (Undead) at {x=1,y=0}.
+SMODS.Atlas {
+    key = "igtm_enhancement_wm",
+    path = "igtm_enhancement_wm.png",
+    px = 71,
+    py = 95,
+}
+
 -- ---------------------------------------------------------------------------
 --  Helpers
 -- ---------------------------------------------------------------------------
@@ -962,4 +971,32 @@ SMODS.Back {
             end,
         }))
     end,
+}
+
+-- ===========================================================================
+--  ENHANCEMENT WATERMARKS
+--  The star (Holy) and the skull (Undead) from the enhancement cards, drawn
+--  see-through over the face of any card that carries that enhancement.
+--  They sit above the card front (order 25) and below seals (30) and stickers.
+-- ===========================================================================
+
+SMODS.DrawStep {
+    key = "igtm_enhancement_watermark",
+    order = 25,
+    func = function(self, layer)
+        if not self.children or not self.children.center then return end
+        local pos
+        if SMODS.has_enhancement(self, "m_igtm_holy") then
+            pos = { x = 0, y = 0 }
+        elseif SMODS.has_enhancement(self, "m_igtm_undead") then
+            pos = { x = 1, y = 0 }
+        end
+        if not pos then return end
+
+        local wm = SMODS.create_sprite(self.T.x, self.T.y, self.T.w, self.T.h,
+            "igtm_enhancement_wm", pos)
+        wm.role.draw_major = self
+        wm:draw_shader("dissolve", nil, nil, nil, self.children.center)
+    end,
+    conditions = { vortex = false, facing = "front" },
 }
