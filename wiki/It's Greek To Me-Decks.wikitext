@@ -1,0 +1,13 @@
+{{modsubpage}}
+It's Greek To Me adds 1 new '''[[v:Decks|Deck]]''' to the game.
+
+== List of Decks ==
+{| class="wikitable sortable" style="image-rendering:pixelated"
+! Deck !! Name !! Description !! Unlock Condition
+|-
+| [[File:The Gods Deck (It's Greek To Me).png|142px]]
+| The Gods Deck || Start with 1 random {{Ct|attention|It's Greek To Me}} Joker
+| Discover any {{Ct|attention|It's Greek To Me}} Joker
+|}
+
+[[Category:Decks]]

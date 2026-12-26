@@ -1,0 +1,15 @@
+{{modsubpage|Consumables}}
+It's Greek To Me adds 2 new '''[[v:Tarot Cards|Tarot Cards]]''', both of which enhance one selected card into one of the mod's custom enhancements.
+
+== List of Tarot Cards ==
+{| class="wikitable sortable" style="image-rendering:pixelated"
+! Tarot Card !! Name !! Effect
+|-
+| [[File:Charon Tarot (It's Greek To Me).png|142px]] || Charon
+| Enhances {{Ct|attention|1}} selected card into an {{Ct|attention|[[../Card Modifiers#Enhancements|Undead Card]]}}
+|-
+| [[File:Mount Olympus Tarot (It's Greek To Me).png|142px]] || Mount Olympus
+| Enhances {{Ct|attention|1}} selected card into a {{Ct|attention|[[../Card Modifiers#Enhancements|Holy Card]]}}
+|}
+
+[[Category:Tarot Cards]]

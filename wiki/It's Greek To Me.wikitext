@@ -1,0 +1,45 @@
+{{ModInfobox
+| name = It's Greek To Me
+| latestversion = 0.1.0
+| author = Prince_Tormar
+| source = {{social|github|https://github.com/jawcomputers-Mods/its-greek-to-me}}
+| dependencies = [[Steamodded]] >= 26.829
+| conflicts = 
+| otherlinks = 
+| internalid = its_greek_to_me
+| modprefix = igtm
+| badgebgcolor = #3f7fd1
+| badgetextcolor = #fff
+}}
+
+'''It's Greek To Me''' is a content mod developed by Prince_Tormar. It was released on December 26, 2026. The mod adds a set of Greek-mythology-themed Jokers, Planet Cards, Tarot Cards, card enhancements, and a Deck, and is designed to fit alongside the vanilla game rather than to break its balance.
+
+== Features ==
+<div style="overflow-x: hidden">
+{{Linkportal
+ | title = CORE ADDITIONS
+ | gridheight = 5.4
+ | image1 = Zeus (It's Greek To Me).png{{!}}90px       | link1 = /Jokers/
+ | image2 = The Gods Deck (It's Greek To Me).png{{!}}90px | link2 = /Decks/
+ | image3 = Holy (It's Greek To Me).png{{!}}90px      | link3 = /Card Modifiers/
+ | image4 = Undead (It's Greek To Me).png{{!}}90px    | link4 = /Card Modifiers/
+}}
+{{Linkportal
+ | title = CONSUMABLES
+ | gridheight = 5.4
+ | image1 = Gaia Planet (It's Greek To Me).png{{!}}90px        | link1 = /Planet Cards/
+ | image2 = Ouranos Planet (It's Greek To Me).png{{!}}90px     | link2 = /Planet Cards/
+ | image3 = Charon Tarot (It's Greek To Me).png{{!}}90px       | link3 = /Tarot Cards/
+ | image4 = Mount Olympus Tarot (It's Greek To Me).png{{!}}90px | link4 = /Tarot Cards/
+}}
+</div>
+
+== Content ==
+* [[It's Greek To Me/Jokers|Jokers]] — 14 Olympian Jokers
+* [[It's Greek To Me/Planet Cards|Planet Cards]] — 2 new Planet Cards
+* [[It's Greek To Me/Tarot Cards|Tarot Cards]] — 2 new Tarot Cards
+* [[It's Greek To Me/Card Modifiers|Card Modifiers]] — 2 new enhancements
+* [[It's Greek To Me/Decks|Decks]] — 1 new Deck
+
+[[Category:Content Mods]]
+{{VortexColors|#3f7fd1|#009dff}}

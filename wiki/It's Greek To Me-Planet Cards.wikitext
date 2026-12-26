@@ -1,0 +1,15 @@
+{{modsubpage|Consumables}}
+It's Greek To Me adds 2 new '''[[v:Planet Cards|Planet Cards]]''', both of which level up a poker hand in the same manner as the vanilla Planet Cards.
+
+== List of Planet Cards ==
+{| class="wikitable sortable" style="image-rendering:pixelated"
+! Planet Card !! Name !! Addition !! Poker Hand
+|-
+| [[File:Gaia Planet (It's Greek To Me).png|142px]] || Gaia
+| {{Ct|mult|+3}} Mult and {{Ct|chips|+35}} Chips || [[v:Full House|Full House]]
+|-
+| [[File:Ouranos Planet (It's Greek To Me).png|142px]] || Ouranos
+| {{Ct|mult|+2}} Mult and {{Ct|chips|+30}} Chips || [[v:Two Pair|Two Pair]]
+|}
+
+[[Category:Planet Cards]]

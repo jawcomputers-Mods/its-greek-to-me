@@ -1,0 +1,93 @@
+{{modsubpage|Jokers}}{{Uses Many Images}}
+It's Greek To Me adds 14 new '''[[v:Jokers|Jokers]]''', each themed after a figure from Greek mythology. They are spread across the three standard rarities: 2 {{ct|attention|Rare}}, 11 {{ct|attention|Uncommon}}, and 1 {{ct|attention|Common}}.
+
+== List of It's Greek To Me Jokers ==
+{| class="wikitable sortable" style="image-rendering:pixelated"
+! style="width:142px" | Joker !! Effect !! Cost !! Rarity !! Type
+|-
+| {{captimg||Zeus}}
+| Shuffles all {{ct|attention|Jokers}} and gives {{ct|xmult|X2}} Mult
+| {{ct|cash|$8}}
+| {{rarity|Rare}}
+| {{jtype|Xm}}
+|-
+| {{captimg||Hera}}
+| If hand contains a {{ct|attention|King}} and a {{ct|attention|Queen}}, gives {{ct|xmult|X3}} Mult<br>If hand contains a {{ct|attention|Queen}} and a {{ct|attention|Jack}} but no {{ct|attention|King}}, {{ct|red|destroy}} this Joker
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|Xm}}
+|-
+| {{captimg||Poseidon}}
+| {{ct|red|Red}} cards give {{ct|mult|+3}} Mult
+| {{ct|cash|$5}}
+| {{rarity|Common}}
+| {{jtype|+m}}
+|-
+| {{captimg||Demeter}}
+| Raises one random played card's {{ct|attention|rank}} by 1<br>If this creates an {{ct|attention|Ace}}, gives {{ct|cash|$10}}
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|#!}}
+|-
+| {{captimg||Apollo}}
+| Gives {{ct|xchips|X2}} Chips
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|Xc}}
+|-
+| {{captimg||Artemis}}
+| Draws {{ct|attention|2}} extra cards when hand is played<br>If either card is a {{ct|attention|2}}, destroy both and give {{ct|cash|$5}}
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|[+]}}
+|-
+| {{captimg||Ares}}
+| All cards held in hand gain {{ct|chips|+2}} Chips and {{ct|mult|+1}} Mult<br>{{ct|inactive|(permanently)}}
+| {{ct|cash|$7}}
+| {{rarity|Uncommon}}
+| {{jtype|#!}}
+|-
+| {{captimg||Aphrodite}}
+| {{ct|red|Hearts}} give {{ct|xmult|X2}} Mult<br>All other suits give {{ct|mult|+2}} Mult
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|Xm}}
+|-
+| {{captimg||Hephaestus}}
+| {{ct|attention|Spades}} give {{ct|xmult|X2}} Mult<br>All other suits give {{ct|mult|+2}} Mult
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|Xm}}
+|-
+| {{captimg||Hermes}}
+| {{ct|attention|Diamonds}} give {{ct|xmult|X2}} Mult<br>All other suits give {{ct|mult|+2}} Mult
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|Xm}}
+|-
+| {{captimg||Hades}}
+| {{ct|attention|Clubs}} give {{ct|xmult|X2}} Mult<br>All other suits give {{ct|mult|+2}} Mult
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|Xm}}
+|-
+| {{captimg||Dionysus}}
+| Gives a random {{ct|mult|Mult}} between {{ct|attention|-5}} and {{ct|attention|20}}<br>{{ct|inactive|(I'm not that drunk!)}}
+| {{ct|cash|$5}}
+| {{rarity|Uncommon}}
+| {{jtype|+m}}
+|-
+| {{captimg||Hestia}}
+| If hand contains a {{ct|attention|Pair}}, all scoring cards gain {{ct|chips|+2.5}} Chips<br>{{ct|inactive|(permanently)}}
+| {{ct|cash|$6}}
+| {{rarity|Uncommon}}
+| {{jtype|#!}}
+|-
+| {{captimg||Chaos}}
+| Each hand, one random effect: {{ct|xmult|X10}} Mult {{!}} {{ct|xmult|X-2}} Mult {{!}} Discard a played card {{!}} {{ct|cash|+$20}} {{!}} {{ct|cash|-$20}} {{!}} {{ct|inactive|Does nothing}}<br>{{ct|inactive|(The effect is shown for each hand played)}}
+| {{ct|cash|$8}}
+| {{rarity|Rare}}
+| {{jtype|?!}}
+|}
+
+[[Category:Jokers]]

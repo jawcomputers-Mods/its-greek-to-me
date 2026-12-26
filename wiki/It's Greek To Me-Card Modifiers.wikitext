@@ -1,0 +1,15 @@
+{{modsubpage}}
+It's Greek To Me adds 2 new '''[[v:Card Modifiers|card modifiers]]''', both of which are enhancements.
+
+== Enhancements ==
+{| class="wikitable sortable" style="image-rendering:pixelated"
+! Enhancement !! Name !! Effect
+|-
+! [[File:Holy (It's Greek To Me).png|142px]]
+| Holy Card || Doubles the {{ct|chips|Chip}} value of the cards on both sides of this card when played
+|-
+! [[File:Undead (It's Greek To Me).png|142px]]
+| Undead Card || If this card is played and scored, {{ct|xmult|X10}} Mult and {{ct|red|destroy}} this card
+|}
+
+[[Category:Card Modifiers]]
